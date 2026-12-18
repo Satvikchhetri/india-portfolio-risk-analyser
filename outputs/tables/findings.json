@@ -1,0 +1,374 @@
+{
+  "data": {
+    "tickers": [
+      "HDFCBANK.NS",
+      "RELIANCE.NS",
+      "LT.NS",
+      "INFY.NS",
+      "ADANIPORTS.NS"
+    ],
+    "benchmark": "^NSEI",
+    "start": "2016-12-19",
+    "end": "2026-12-17",
+    "trading_days": 2466,
+    "quality": {
+      "rows_downloaded": 2471,
+      "missing_per_ticker": {
+        "HDFCBANK.NS": 0,
+        "RELIANCE.NS": 0,
+        "LT.NS": 0,
+        "INFY.NS": 0,
+        "ADANIPORTS.NS": 0,
+        "^NSEI": 5
+      },
+      "duplicate_dates": 0,
+      "non_positive_prices": 0,
+      "rows_kept": 2466,
+      "rows_dropped": 5
+    },
+    "risk_free": 0.065,
+    "cost_bps_headline": 0.0,
+    "weights": {
+      "HDFCBANK.NS": 0.2,
+      "RELIANCE.NS": 0.2,
+      "LT.NS": 0.2,
+      "INFY.NS": 0.2,
+      "ADANIPORTS.NS": 0.2
+    },
+    "initial": 100000.0
+  },
+  "summary": {
+    "HDFCBANK.NS": {
+      "label": "HDFC Bank",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 2.2705012568,
+      "cagr": 0.1258918608,
+      "volatility": 0.2325029457,
+      "sharpe": 0.3579341195,
+      "max_drawdown": -0.4105498086,
+      "drawdown_peak": "2019-12-23T00:00:00.000",
+      "drawdown_trough": "2020-03-24T00:00:00.000",
+      "drawdown_recovery": "2020-11-06T00:00:00.000",
+      "beta_vs_benchmark": 1.050828708,
+      "best_day": 0.1159957214,
+      "worst_day": -0.1260690224
+    },
+    "RELIANCE.NS": {
+      "label": "Reliance",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 4.3676631526,
+      "cagr": 0.1831192229,
+      "volatility": 0.2736956494,
+      "sharpe": 0.5264621544,
+      "max_drawdown": -0.4508834882,
+      "drawdown_peak": "2019-12-19T00:00:00.000",
+      "drawdown_trough": "2020-03-23T00:00:00.000",
+      "drawdown_recovery": "2020-06-15T00:00:00.000",
+      "beta_vs_benchmark": 1.1040154368,
+      "best_day": 0.14718025,
+      "worst_day": -0.1315386409
+    },
+    "LT.NS": {
+      "label": "Larsen & Toubro",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 4.5797891794,
+      "cagr": 0.1877168485,
+      "volatility": 0.2614738854,
+      "sharpe": 0.554881672,
+      "max_drawdown": -0.5444240487,
+      "drawdown_peak": "2019-05-27T00:00:00.000",
+      "drawdown_trough": "2020-03-24T00:00:00.000",
+      "drawdown_recovery": "2021-02-02T00:00:00.000",
+      "beta_vs_benchmark": 1.1017409328,
+      "best_day": 0.0943519064,
+      "worst_day": -0.1626574492
+    },
+    "INFY.NS": {
+      "label": "Infosys",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 1.9192313324,
+      "cagr": 0.1131628881,
+      "volatility": 0.2734535599,
+      "sharpe": 0.3002141577,
+      "max_drawdown": -0.4817164388,
+      "drawdown_peak": "2024-12-13T00:00:00.000",
+      "drawdown_trough": "2026-07-01T00:00:00.000",
+      "drawdown_recovery": null,
+      "beta_vs_benchmark": 0.8315838744,
+      "best_day": 0.1203341378,
+      "worst_day": -0.1618804906
+    },
+    "ADANIPORTS.NS": {
+      "label": "Adani Ports",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 5.9936566414,
+      "cagr": 0.2148657463,
+      "volatility": 0.3619612217,
+      "sharpe": 0.5534342541,
+      "max_drawdown": -0.529210669,
+      "drawdown_peak": "2018-01-24T00:00:00.000",
+      "drawdown_trough": "2020-03-23T00:00:00.000",
+      "drawdown_recovery": "2020-12-04T00:00:00.000",
+      "beta_vs_benchmark": 1.2439645822,
+      "best_day": 0.1530187115,
+      "worst_day": -0.2114965853
+    },
+    "^NSEI": {
+      "label": "Nifty 50",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 2.1662316769,
+      "cagr": 0.1222472573,
+      "volatility": 0.1622711389,
+      "sharpe": 0.4074525597,
+      "max_drawdown": -0.3843985245,
+      "drawdown_peak": "2020-01-14T00:00:00.000",
+      "drawdown_trough": "2020-03-23T00:00:00.000",
+      "drawdown_recovery": "2020-11-09T00:00:00.000",
+      "beta_vs_benchmark": 1.0,
+      "best_day": 0.0876321047,
+      "worst_day": -0.1298046607
+    },
+    "Buy and hold": {
+      "label": "Buy and hold",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 3.8261683125,
+      "cagr": 0.1705960881,
+      "volatility": 0.1933705022,
+      "sharpe": 0.593645087,
+      "max_drawdown": -0.4123968446,
+      "drawdown_peak": "2020-01-13T00:00:00.000",
+      "drawdown_trough": "2020-03-23T00:00:00.000",
+      "drawdown_recovery": "2020-07-17T00:00:00.000",
+      "beta_vs_benchmark": 1.0735172058,
+      "best_day": 0.1001028955,
+      "worst_day": -0.1371979689
+    },
+    "Annual rebalancing": {
+      "label": "Annual rebalancing",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 4.1415944586,
+      "cagr": 0.178035796,
+      "volatility": 0.1921874347,
+      "sharpe": 0.6299538002,
+      "max_drawdown": -0.4130568433,
+      "drawdown_peak": "2020-01-13T00:00:00.000",
+      "drawdown_trough": "2020-03-23T00:00:00.000",
+      "drawdown_recovery": "2020-07-28T00:00:00.000",
+      "beta_vs_benchmark": 1.0641351824,
+      "best_day": 0.0914987023,
+      "worst_day": -0.1408832382
+    },
+    "Quarterly rebalancing": {
+      "label": "Quarterly rebalancing",
+      "start": "2016-12-19T00:00:00.000",
+      "end": "2026-12-17T00:00:00.000",
+      "observations": 2466,
+      "total_return": 4.4288259836,
+      "cagr": 0.184461406,
+      "volatility": 0.1910103202,
+      "sharpe": 0.6617118345,
+      "max_drawdown": -0.4130568433,
+      "drawdown_peak": "2020-01-13T00:00:00.000",
+      "drawdown_trough": "2020-03-23T00:00:00.000",
+      "drawdown_recovery": "2020-08-11T00:00:00.000",
+      "beta_vs_benchmark": 1.0631176682,
+      "best_day": 0.0914987023,
+      "worst_day": -0.1408832382
+    }
+  },
+  "final_values": {
+    "Buy and hold": 482616.83125257853,
+    "Annual rebalancing": 514159.44586086366,
+    "Quarterly rebalancing": 542882.5983567646,
+    "Nifty 50": 316623.16769139643
+  },
+  "correlation_lowest": {
+    "value": 0.18774673672721665,
+    "pair": [
+      "INFY.NS",
+      "ADANIPORTS.NS"
+    ]
+  },
+  "correlation_highest": {
+    "value": 0.47176633660379513,
+    "pair": [
+      "HDFCBANK.NS",
+      "LT.NS"
+    ]
+  },
+  "mean_pairwise_correlation": 0.3309684607869108,
+  "correlation_with_benchmark": {
+    "HDFCBANK.NS": 0.7334064984543818,
+    "RELIANCE.NS": 0.6545586044953896,
+    "LT.NS": 0.6837423006192546,
+    "INFY.NS": 0.4934734164128205,
+    "ADANIPORTS.NS": 0.5576828053691487
+  },
+  "rolling_beta_range": {
+    "HDFCBANK.NS": {
+      "min": 0.6570292464783203,
+      "max": 1.3104115927359814,
+      "latest": 1.2690365300836122,
+      "min_date": "2018-10-31",
+      "max_date": "2021-05-05"
+    },
+    "RELIANCE.NS": {
+      "min": 0.8383126147152224,
+      "max": 1.505895509043658,
+      "latest": 0.9610851676851246,
+      "min_date": "2021-04-28",
+      "max_date": "2019-05-14"
+    },
+    "LT.NS": {
+      "min": 0.7582074256545401,
+      "max": 1.4658116534805212,
+      "latest": 1.3191934165596868,
+      "min_date": "2023-10-20",
+      "max_date": "2025-02-07"
+    },
+    "INFY.NS": {
+      "min": 0.30089831334129047,
+      "max": 1.4234591411300124,
+      "latest": 0.7610339751407911,
+      "min_date": "2019-10-18",
+      "max_date": "2024-01-15"
+    },
+    "ADANIPORTS.NS": {
+      "min": 0.7149763518117408,
+      "max": 2.1705298926238745,
+      "latest": 1.1453894771586366,
+      "min_date": "2021-03-31",
+      "max_date": "2023-12-11"
+    }
+  },
+  "buy_and_hold_final_weights": {
+    "HDFCBANK.NS": 0.135532001581895,
+    "RELIANCE.NS": 0.22243994842527967,
+    "LT.NS": 0.23123060855233912,
+    "INFY.NS": 0.12097511497079476,
+    "ADANIPORTS.NS": 0.28982232646969147
+  },
+  "cost_sensitivity": {
+    "annual_0bps": {
+      "strategy": "annual",
+      "cost_bps": 0,
+      "final_value": 514159.44586086366,
+      "cagr": 0.17803579604036313
+    },
+    "quarterly_0bps": {
+      "strategy": "quarterly",
+      "cost_bps": 0,
+      "final_value": 542882.5983567646,
+      "cagr": 0.18446140599779381
+    },
+    "annual_10bps": {
+      "strategy": "annual",
+      "cost_bps": 10,
+      "final_value": 513887.9699528751,
+      "cagr": 0.1779735384187573
+    },
+    "quarterly_10bps": {
+      "strategy": "quarterly",
+      "cost_bps": 10,
+      "final_value": 542107.6242978588,
+      "cagr": 0.18429209754392128
+    },
+    "annual_25bps": {
+      "strategy": "annual",
+      "cost_bps": 25,
+      "final_value": 513480.9940021952,
+      "cagr": 0.177880151079443
+    },
+    "quarterly_25bps": {
+      "strategy": "quarterly",
+      "cost_bps": 25,
+      "final_value": 540947.1751779821,
+      "cagr": 0.18403816669669704
+    },
+    "annual_50bps": {
+      "strategy": "annual",
+      "cost_bps": 50,
+      "final_value": 512803.33475005545,
+      "cagr": 0.17772450309499366
+    },
+    "quarterly_50bps": {
+      "strategy": "quarterly",
+      "cost_bps": 50,
+      "final_value": 539018.4465607831,
+      "cagr": 0.18361503349859487
+    }
+  },
+  "calendar_year_returns": {
+    "2016": {
+      "Annual rebalancing": 0.004755554320127864,
+      "Buy and hold": 0.004755554320127864,
+      "Nifty 50": 0.01005012197767785
+    },
+    "2017": {
+      "Annual rebalancing": 0.45780891958280523,
+      "Buy and hold": 0.4584712675302487,
+      "Nifty 50": 0.2864595331640314
+    },
+    "2018": {
+      "Annual rebalancing": 0.15867305768854556,
+      "Buy and hold": 0.15252557442890402,
+      "Nifty 50": 0.03151258731330264
+    },
+    "2019": {
+      "Annual rebalancing": 0.11452821296115712,
+      "Buy and hold": 0.13420188909206598,
+      "Nifty 50": 0.12022042836217572
+    },
+    "2020": {
+      "Annual rebalancing": 0.31765438063822793,
+      "Buy and hold": 0.30913581593881845,
+      "Nifty 50": 0.14901649557525531
+    },
+    "2021": {
+      "Annual rebalancing": 0.3547429000753355,
+      "Buy and hold": 0.32288896123302546,
+      "Nifty 50": 0.2411930395873194
+    },
+    "2022": {
+      "Annual rebalancing": 0.05018460812781478,
+      "Buy and hold": 0.02889436681505675,
+      "Nifty 50": 0.04328960480003197
+    },
+    "2023": {
+      "Annual rebalancing": 0.23712616588193303,
+      "Buy and hold": 0.2063456750795385,
+      "Nifty 50": 0.20027834130931543
+    },
+    "2024": {
+      "Annual rebalancing": 0.09803521051196018,
+      "Buy and hold": 0.08432212883078782,
+      "Nifty 50": 0.08804772615806411
+    },
+    "2025": {
+      "Annual rebalancing": 0.13146955803740212,
+      "Buy and hold": 0.13534767357474276,
+      "Nifty 50": 0.10508859224965073
+    },
+    "2026": {
+      "Annual rebalancing": -0.056617862052683376,
+      "Buy and hold": -0.04793767526131665,
+      "Nifty 50": -0.017962372802934334
+    }
+  }
+}
